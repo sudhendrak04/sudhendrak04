@@ -75,8 +75,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sudhendra-kalkotwar/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin" alt="LinkedIn"/></a>
-  <a href="https://x.com/n1troO_O"><img src="https://img.shields.io/badge/X-@n1troO__O-black?style=flat-square&logo=x" alt="X"/></a>
-  <a href="https://www.instagram.com/sudhendraa_/"><img src="https://img.shields.io/badge/Instagram-@sudhendraa__-E4405F?style=flat-square&logo=instagram" alt="Instagram"/></a>
 </p>
 
 <p align="center">
